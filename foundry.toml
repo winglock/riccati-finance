@@ -1,0 +1,35 @@
+[profile.default]
+src = "contracts"
+test = "contracts/test"
+script = "script"
+out = "out"
+libs = ["lib", "node_modules"]
+solc_version = "0.8.28"
+evm_version = "cancun"
+optimizer = true
+optimizer_runs = 500
+via_ir = true
+fs_permissions = [
+  { access = "read", path = "./out" },
+  { access = "read-write", path = "./deployments" }
+]
+remappings = [
+  "@openzeppelin/contracts/=node_modules/@openzeppelin/contracts/",
+  "forge-std/=lib/forge-std/src/"
+]
+
+[fmt]
+line_length = 110
+tab_width = 4
+bracket_spacing = true
+
+[fuzz]
+runs = 512
+
+[invariant]
+runs = 256
+depth = 64
+fail_on_revert = false
+
+[rpc_endpoints]
+arc_testnet = "${ARC_TESTNET_RPC_URL}"

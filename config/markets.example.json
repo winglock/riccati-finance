@@ -1,0 +1,25 @@
+{
+  "markets": [
+    {
+      "id": "arc-usdc-90d",
+      "enabled": false,
+      "accountingAsset": "0x3600000000000000000000000000000000000000",
+      "yieldSource": null,
+      "maturity": null,
+      "label": "USDC-90D",
+      "oracle": {
+        "type": "RiccatiPTOracle",
+        "startingDiscountBps": 9700
+      },
+      "risk": {
+        "maxLtvBps": 6000,
+        "liquidationLtvBps": 7000,
+        "liquidationBonusBps": 500,
+        "supplyCap": null,
+        "borrowCap": null,
+        "safetyCoverLimit": 0
+      },
+      "warning": "Do not enable until the yield source, oracle assumptions, caps, and liquidation path have passed review."
+    }
+  ]
+}

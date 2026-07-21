@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Riccati">
+  <rect width="64" height="64" rx="15" fill="#101713"/>
+  <path d="M32 10a22 22 0 0 0 0 44V42a10 10 0 0 1 0-20V10Z" fill="#8CECC9"/>
+  <path d="M32 10a22 22 0 0 1 0 44V42a10 10 0 0 0 0-20V10Z" fill="#D8FF63"/>
+  <circle cx="51" cy="24" r="5" fill="#FF8B58" stroke="#101713" stroke-width="3"/>
+</svg>

@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "fees": {
+    "yieldFeeBps": 300,
+    "rfqSettlementFeeBps": 10,
+    "loopExecutionFeeBps": 3,
+    "cashflowFeeBps": 300,
+    "loanOriginationFeeBps": 5,
+    "lendingReserveFactorBps": 1000
+  },
+  "revenueDistribution": {
+    "safetyReserveBps": 5000,
+    "treasuryBps": 3000,
+    "securityFundBps": 2000
+  },
+  "safetyModule": {
+    "cooldownSeconds": 1209600,
+    "minimumBootstrapAssets": "100000000",
+    "bootstrapDecimals": 6,
+    "startsDepositsPaused": true,
+    "sharesTransferable": false,
+    "acceptedAsCollateral": false
+  },
+  "termMarkets": {
+    "minimumTermSeconds": 604800,
+    "maximumTermSeconds": 63072000,
+    "expiredYieldClaimWindowSeconds": 15552000,
+    "maximumYieldFeeBps": 500
+  },
+  "loopRouter": {
+    "maximumSteps": 8,
+    "maximumFeeBps": 20,
+    "ytAcceptedAsCollateral": false
+  },
+  "isolatedLending": {
+    "maximumOriginationFeeBps": 20,
+    "maximumReserveFactorBps": 2000,
+    "defaultMaxLtvBps": 6000,
+    "defaultLiquidationLtvBps": 7000,
+    "defaultLiquidationBonusBps": 500,
+    "defaultKinkUtilization": "800000000000000000"
+  },
+  "cashflowMarkets": {
+    "maximumCashflowFeeBps": 1000,
+    "acceptedAsLendingCollateral": false,
+    "loopRouterAllowed": false
+  }
+}

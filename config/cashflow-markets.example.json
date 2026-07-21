@@ -1,0 +1,18 @@
+{
+  "markets": [
+    {
+      "id": "partner-cashflow-example",
+      "enabled": false,
+      "principalAsset": null,
+      "rewardToken": null,
+      "notifier": null,
+      "maturity": null,
+      "label": "ARC-CASHFLOW",
+      "cashflowFeeBps": 300,
+      "cashflowFeeHardCapBps": 1000,
+      "lendingCollateral": false,
+      "loopRouterAllowed": false,
+      "warning": "Principal and reward assets must differ. Notify only tokens actually transferred onchain; never collateralize this market in v0."
+    }
+  ]
+}

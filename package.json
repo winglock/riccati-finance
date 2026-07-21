@@ -1,0 +1,73 @@
+{
+  "name": "riccati-finance",
+  "version": "0.1.0",
+  "private": true,
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/winglock/riccati-finance.git"
+  },
+  "homepage": "https://riccati.finance",
+  "bugs": {
+    "url": "https://github.com/winglock/riccati-finance/issues"
+  },
+  "engines": {
+    "node": ">=22.13.0"
+  },
+  "scripts": {
+    "dev": "vinext dev",
+    "build": "vinext build",
+    "start": "vinext start",
+    "test": "npm run build && node --test tests/rendered-html.test.mjs",
+    "lint": "eslint . --ignore-pattern dist --ignore-pattern .next",
+    "typecheck": "tsc --noEmit",
+    "contracts:build": "forge build && node scripts/sync-contract-artifacts.mjs",
+    "contracts:test": "forge test -vv",
+    "contracts:test:invariant": "forge test --match-path contracts/test/invariant/*.t.sol -vv",
+    "contracts:config:check": "node scripts/validate-config.mjs",
+    "contracts:config:check:rpc": "node --env-file-if-exists=.env scripts/validate-config.mjs --rpc",
+    "contracts:deploy:role-safes": "forge script script/DeployRoleSafes.s.sol:DeployRoleSafes --rpc-url arc_testnet -vvvv",
+    "contracts:deploy:role-safes:broadcast": "forge script script/DeployRoleSafes.s.sol:DeployRoleSafes --rpc-url arc_testnet --broadcast --account riccati-deployer -vvvv",
+    "contracts:deploy:arc": "forge script script/DeployRiccati.s.sol:DeployRiccati --rpc-url arc_testnet -vvvv",
+    "contracts:deploy:arc:broadcast": "forge script script/DeployRiccati.s.sol:DeployRiccati --rpc-url arc_testnet --broadcast --account riccati-deployer -vvvv",
+    "contracts:deploy:test-yield": "forge script script/DeployArcTestYieldSource.s.sol:DeployArcTestYieldSource --rpc-url arc_testnet -vvvv",
+    "contracts:deploy:test-yield:broadcast": "forge script script/DeployArcTestYieldSource.s.sol:DeployArcTestYieldSource --rpc-url arc_testnet --broadcast --account riccati-deployer -vvvv",
+    "contracts:deploy:market": "forge script script/DeployMarket.s.sol:DeployMarket --rpc-url arc_testnet -vvvv",
+    "contracts:deploy:market:broadcast": "forge script script/DeployMarket.s.sol:DeployMarket --rpc-url arc_testnet --broadcast --account riccati-deployer -vvvv",
+    "contracts:deploy:cashflow": "forge script script/DeployCashflowMarket.s.sol:DeployCashflowMarket --rpc-url arc_testnet -vvvv",
+    "contracts:deploy:cashflow:broadcast": "forge script script/DeployCashflowMarket.s.sol:DeployCashflowMarket --rpc-url arc_testnet --broadcast --account riccati-deployer -vvvv",
+    "contracts:deployment:verify": "node --env-file-if-exists=.env scripts/verify-deployment.mjs",
+    "contracts:deployment:verify:initialized": "node --env-file-if-exists=.env scripts/verify-deployment.mjs --initialized",
+    "contracts:safe-batch": "node --env-file-if-exists=.env scripts/generate-safe-batch.mjs",
+    "contracts:safe-batch:test": "node --test tests/generate-safe-batch.test.mjs",
+    "verify:local": "npm run contracts:config:check && npm run contracts:safe-batch:test && forge fmt --check contracts script && npm run contracts:build && npm run contracts:test && npm run typecheck && npm run lint && npm test",
+    "verify:live": "npm run contracts:config:check:rpc && npm run contracts:deployment:verify -- deployments/5042002-v1-core.json"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "5.6.1",
+    "next": "16.2.10",
+    "react": "19.2.6",
+    "react-dom": "19.2.6",
+    "viem": "2.55.2"
+  },
+  "devDependencies": {
+    "@cloudflare/vite-plugin": "1.45.1",
+    "@tailwindcss/postcss": "4.2.1",
+    "@types/node": "22.19.19",
+    "@types/react": "19.2.14",
+    "@types/react-dom": "19.2.3",
+    "@vitejs/plugin-react": "6.0.2",
+    "@vitejs/plugin-rsc": "0.5.26",
+    "eslint": "9.39.4",
+    "eslint-config-next": "16.2.10",
+    "react-server-dom-webpack": "19.2.6",
+    "tailwindcss": "4.2.1",
+    "typescript": "5.9.3",
+    "vinext": "0.0.50",
+    "vite": "8.1.5",
+    "wrangler": "4.112.0"
+  },
+  "overrides": {
+    "postcss": "8.5.20"
+  },
+  "type": "module"
+}

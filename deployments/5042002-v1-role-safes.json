@@ -1,0 +1,31 @@
+{
+  "schema": "riccati.role-safes.v1",
+  "chainId": 5042002,
+  "network": "Arc Public Testnet",
+  "deployedAtBlock": 52787682,
+  "deployedAtTimestamp": 1784556382,
+  "deployer": "0x5d246Dc8D380D979b9e716c70C7bF371425B6Bff",
+  "safeOwner": "0x2CD30F5A511B2c7DbDD1e6Baa3AeA1c653EACEB0",
+  "safeVersion": "1.4.1",
+  "threshold": 1,
+  "safeL2Singleton": "0x29fcB43b46531BcA003ddC8FCB67FFE91900C762",
+  "safeProxyFactory": "0x4e1DCf7AD4e460CfD30791CCC4F9c8a4f820ec67",
+  "fallbackHandler": "0xfd0732Dc9E303f09fCEf3a7388Ad10A83459Ec99",
+  "protocolAdmin": "0x941b32e45029b2F9Fd481a3747618f71109FDa86",
+  "guardian": "0xeb18E37E6722d38cf343715B0d7A2F4FB2555306",
+  "treasury": "0xCd2775a59241bE4116999DB95808dD06139E782b",
+  "securityFund": "0x03cafC16B4Aa7ef172Ff372c0e9285e51ab80e32",
+  "transactions": {
+    "protocolAdmin": "0x043892a241f9b4f39dc568a056a5b30b5086dcc74f33131222e911f52660f4f6",
+    "guardian": "0x65759eff4cdcfe99f28fa73da4facac093e8c254d65d568406eacc51d2efeb22",
+    "treasury": "0x1146ef47423090e9122699e3d210932f8eb5ab35f7843cf213ce5d72400f10cc",
+    "securityFund": "0xf842b118433b111cadc11ddbfa40a92630e1bb674f68b89aff9a686a2d2e4f91"
+  },
+  "verification": {
+    "allReceiptsSucceeded": true,
+    "masterCopyMatched": true,
+    "ownersMatched": true,
+    "thresholdMatched": true,
+    "fallbackHandlerMatched": true
+  }
+}

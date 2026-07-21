@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">Riccati — programmable term capital on Arc</title>
+  <desc id="description">An abstract term-structure curve separates into a stable foundation and a flowing cash-flow path.</desc>
+  <defs>
+    <linearGradient id="background" x1="90" y1="36" x2="1100" y2="600" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FBFCFB"/>
+      <stop offset="0.54" stop-color="#F3F7F5"/>
+      <stop offset="1" stop-color="#EEF2FF"/>
+    </linearGradient>
+    <radialGradient id="mint" cx="0" cy="0" r="1" gradientTransform="translate(960 120) rotate(128) scale(480 430)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#BBF1DF" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#BBF1DF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="peach" cx="0" cy="0" r="1" gradientTransform="translate(1140 24) rotate(145) scale(300 270)" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFD8BE" stop-opacity="0.9"/>
+      <stop offset="1" stop-color="#FFD8BE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="curve" x1="700" y1="320" x2="1090" y2="320" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#161C19"/>
+      <stop offset="0.48" stop-color="#36A982"/>
+      <stop offset="1" stop-color="#6B7AF7"/>
+    </linearGradient>
+    <filter id="shadow" x="-40%" y="-40%" width="180%" height="180%">
+      <feDropShadow dx="0" dy="18" stdDeviation="24" flood-color="#27352F" flood-opacity="0.14"/>
+    </filter>
+  </defs>
+
+  <rect width="1200" height="630" rx="32" fill="url(#background)"/>
+  <rect width="1200" height="630" rx="32" fill="url(#mint)"/>
+  <rect width="1200" height="630" rx="32" fill="url(#peach)"/>
+
+  <g fill="none" stroke="#17201C" stroke-opacity="0.08">
+    <path d="M64 84H1136"/>
+    <path d="M64 546H1136"/>
+    <path d="M682 84V546"/>
+  </g>
+
+  <g transform="translate(76 82)">
+    <g transform="translate(0 2)">
+      <circle cx="18" cy="18" r="18" fill="#14201A"/>
+      <path d="M18 7a11 11 0 0 0 0 22V23a5 5 0 0 1 0-10V7Z" fill="#9CE6CE"/>
+      <path d="M18 7a11 11 0 0 1 0 22V23a5 5 0 0 0 0-10V7Z" fill="#DDF48B"/>
+    </g>
+    <text x="54" y="30" fill="#111714" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="28" font-weight="720" letter-spacing="7">RICCATI</text>
+  </g>
+
+  <g transform="translate(76 206)" fill="#111714" font-family="Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
+    <text font-size="68" font-weight="690" letter-spacing="-3.2">
+      <tspan x="0" y="0">Term capital,</tspan>
+      <tspan x="0" y="78">in motion.</tspan>
+    </text>
+    <text x="2" y="196" fill="#56605B" font-size="22" font-weight="430">Separate principal from cash flow.</text>
+    <text x="2" y="228" fill="#56605B" font-size="22" font-weight="430">Borrow and compound inside explicit limits.</text>
+    <text x="2" y="304" fill="#14775B" font-size="15" font-weight="650" letter-spacing="3.2">PROGRAMMABLE TERM CAPITAL ON ARC</text>
+  </g>
+
+  <g transform="translate(700 128)" filter="url(#shadow)">
+    <rect width="424" height="374" rx="56" fill="#FFFFFF" fill-opacity="0.78" stroke="#FFFFFF" stroke-width="2"/>
+    <text x="38" y="58" fill="#68716D" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" letter-spacing="1.2">y′ = q₀ + q₁y + q₂y²</text>
+
+    <circle cx="92" cy="194" r="41" fill="#F9FBFA" stroke="#D5DDD9" stroke-width="2"/>
+    <circle cx="92" cy="194" r="12" fill="#16201B"/>
+
+    <path d="M133 194C188 194 188 122 244 122H316" stroke="url(#curve)" stroke-width="8" stroke-linecap="round"/>
+    <path d="M133 194C188 194 188 266 244 266H316" stroke="url(#curve)" stroke-width="8" stroke-linecap="round"/>
+
+    <g transform="translate(316 82)">
+      <rect width="72" height="80" rx="24" fill="#E9F8F2" stroke="#C6E8DC"/>
+      <path d="M20 52H52M24 42H48M29 32H43" stroke="#177B5D" stroke-width="4" stroke-linecap="round"/>
+    </g>
+    <g transform="translate(316 226)">
+      <rect width="72" height="80" rx="24" fill="#EEF0FF" stroke="#D7DAFA"/>
+      <path d="M17 43C24 25 31 61 38 43C45 25 52 61 57 43" stroke="#5869E8" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+
+    <text x="38" y="340" fill="#68716D" font-family="Inter, ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="620" letter-spacing="2.2">ONE SOURCE · TWO CLAIMS · BOUNDED CREDIT</text>
+  </g>
+</svg>

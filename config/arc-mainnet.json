@@ -1,0 +1,46 @@
+{
+  "name": "Arc Mainnet",
+  "status": "upcoming",
+  "chainId": null,
+  "chainIdHex": null,
+  "rpcHttp": null,
+  "rpcWs": null,
+  "explorer": null,
+  "explorerApi": null,
+  "contractVerification": null,
+  "gasTracker": null,
+  "statusPage": "https://status.arc.io",
+  "faucet": null,
+  "confirmations": null,
+  "nativeCurrency": {
+    "name": "USDC",
+    "symbol": "USDC",
+    "nativeDecimals": null,
+    "erc20AccountingDecimals": 6,
+    "displayDecimals": 6
+  },
+  "contracts": {
+    "usdc": null,
+    "eurc": null,
+    "usyc": null,
+    "usycTeller": null,
+    "permit2": null,
+    "multicall3": null,
+    "create2Factory": null
+  },
+  "cctp": {
+    "version": null,
+    "domain": null,
+    "tokenMessenger": null,
+    "messageTransmitter": null,
+    "tokenMinter": null
+  },
+  "gateway": {
+    "wallet": null,
+    "minter": null
+  },
+  "sources": [
+    "https://docs.arc.io/arc/concepts/deployment-model"
+  ],
+  "warning": "Do not fill these values by inference. Arc has not published public mainnet metadata or contract addresses."
+}

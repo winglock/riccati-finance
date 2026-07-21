@@ -1,0 +1,39 @@
+{
+  "protocolAdmin": {
+    "recommendedControl": "Safe multisig, 3-of-5",
+    "permissions": [
+      "Own core contracts",
+      "Bootstrap the safety module with real USDC before opening deposits",
+      "Assign the separate guardian on newly deployed pausable contracts",
+      "Allowlist yield sources and markets",
+      "Change fee configuration within immutable caps",
+      "Configure safety cover limits"
+    ]
+  },
+  "guardian": {
+    "recommendedControl": "Separate Safe multisig, 2-of-3",
+    "permissions": [
+      "Pause lending supply or borrowing during an incident",
+      "Pause new term/cashflow splits, RFQ fills, or looping; cannot unpause"
+    ]
+  },
+  "treasury": {
+    "recommendedControl": "Operations Safe multisig, 2-of-3",
+    "permissions": [
+      "Receive the 30% operations share of realized USDC revenue",
+      "Receive 100% of non-USDC revenue for controlled conversion back to USDC before final 50/30/20 distribution"
+    ]
+  },
+  "securityFund": {
+    "recommendedControl": "Security Safe multisig, 2-of-3 with independent signers",
+    "permissions": [
+      "Receive the 20% audit, bug bounty, and incident-response share"
+    ]
+  },
+  "deployer": {
+    "recommendedControl": "One-time encrypted Foundry keystore or hardware-backed signer",
+    "permissions": [
+      "Deploy contracts only; receives no protocol ownership"
+    ]
+  }
+}

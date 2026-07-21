@@ -1,0 +1,19 @@
+{
+  "schema": "riccati.contract-artifacts.v1",
+  "contracts": {
+    "RiccatiCashflowMarket": "RiccatiCashflowMarket.json",
+    "RiccatiFeeController": "RiccatiFeeController.json",
+    "RiccatiIsolatedLending": "RiccatiIsolatedLending.json",
+    "RiccatiLoopRouter": "RiccatiLoopRouter.json",
+    "RiccatiPairVault": "RiccatiPairVault.json",
+    "RiccatiRFQSettlement": "RiccatiRFQSettlement.json",
+    "RiccatiSafetyModule": "RiccatiSafetyModule.json",
+    "RiccatiSeriesFactory": "RiccatiSeriesFactory.json",
+    "RiccatiTermMarket": "RiccatiTermMarket.json",
+    "RiccatiManualOracle": "RiccatiManualOracle.json",
+    "RiccatiPTOracle": "RiccatiPTOracle.json",
+    "RiccatiPrincipalToken": "RiccatiPrincipalToken.json",
+    "RiccatiYieldToken": "RiccatiYieldToken.json",
+    "MockYieldVault": "MockYieldVault.json"
+  }
+}

@@ -1,0 +1,40 @@
+name: Contracts
+
+on:
+  pull_request:
+    paths:
+      - "contracts/**"
+      - "script/**"
+      - "config/**"
+      - "scripts/**"
+      - "tests/generate-safe-batch.test.mjs"
+      - "foundry.toml"
+      - "package-lock.json"
+      - "package.json"
+      - ".github/workflows/contracts.yml"
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: foundry-rs/foundry-toolchain@v1
+        with:
+          version: v1.7.1
+      - run: npm ci
+      - run: npm run contracts:config:check
+      - run: npm run contracts:safe-batch:test
+      - run: forge fmt --check contracts script
+      - run: npm run contracts:build
+      - run: git diff --exit-code -- artifacts/riccati
+      - run: forge test -vv

@@ -1,0 +1,69 @@
+{
+  "schema": "riccati.deployment.v1",
+  "chainId": 5042002,
+  "network": "Arc Public Testnet",
+  "deploymentState": "fresh-uninitialized",
+  "deployedAtBlock": 52788211,
+  "finalizedAtBlock": 52788214,
+  "deployedAtTimestamp": 1784556655,
+  "finalizedAtTimestamp": 1784556657,
+  "deployer": "0x5d246Dc8D380D979b9e716c70C7bF371425B6Bff",
+  "protocolAdmin": "0x941b32e45029b2F9Fd481a3747618f71109FDa86",
+  "guardian": "0xeb18E37E6722d38cf343715B0d7A2F4FB2555306",
+  "treasury": "0xCd2775a59241bE4116999DB95808dD06139E782b",
+  "securityFund": "0x03cafC16B4Aa7ef172Ff372c0e9285e51ab80e32",
+  "usdc": "0x3600000000000000000000000000000000000000",
+  "safetyModule": "0xeD537bFa8d059894fd53f619ADBe236a423E4343",
+  "feeController": "0x665a72C5EeEe2D3Ab6c5AD7dc4CF7d754f90cD57",
+  "seriesFactory": "0xf48250Bb09c1188884C78d76930D077476F1D439",
+  "rfqSettlement": "0xE3932f379502C137744284d56355DE14cF7EF009",
+  "loopRouter": "0x7954338369a2E91b48b372E50560C55FC4453497",
+  "defaultYieldFeeBps": 300,
+  "rfqFeeBps": 10,
+  "loopFeeBps": 3,
+  "safetyCooldownSeconds": 1209600,
+  "revenueSplitBps": {
+    "safety": 5000,
+    "treasury": 3000,
+    "securityFund": 2000
+  },
+  "transactions": {
+    "safetyModule": "0xf54f1c73117e6526cc79b681d212630f56d9d9078a80454aaa12f3b2b5842b53",
+    "feeController": "0x87d01929ae0f69329f0253ff6973efc40c2bcb8974068a7377ea75ef02d09ad2",
+    "seriesFactory": "0x4d1e48f164bf9375b0642510216dfdeb9ebf6f40109bd1e77b5362a451d20d8c",
+    "rfqSettlement": "0x3ea1e9eecad18de102e1f07ec012ffaa46b8fa052f2ade8f86e3453a4fa62445",
+    "loopRouter": "0x2ea7be723dcbab21b26860f8ab35da4694fe76015dabe1b09408e99e5f91e6b2"
+  },
+  "runtimeCodeHashes": {
+    "safetyModule": "0x601d7c387f055df7cc4f40bbb9d15b89d1e14c8311f09626cedb99dc8318fb13",
+    "feeController": "0xf92c4f1ab0445390f007cde830e6d1933624df19c6c979c2bc7a0b7d1d232445",
+    "seriesFactory": "0xf088bb8b123238aaaf243e6c41ac8c9ebad492bff5b95083d049cc3fc596ed13",
+    "rfqSettlement": "0x3429dec94b8159b75a5e26b3a425e8f75478d41f079d40463e48abc98f8d44df",
+    "loopRouter": "0xb4bc8e2cb6129c081d2e4edc5866f457f5e67429f0461183f678e084919e2eab"
+  },
+  "explorer": {
+    "safetyModule": "https://testnet.arcscan.app/address/0xed537bfa8d059894fd53f619adbe236a423e4343",
+    "feeController": "https://testnet.arcscan.app/address/0x665a72c5eeee2d3ab6c5ad7dc4cf7d754f90cd57",
+    "seriesFactory": "https://testnet.arcscan.app/address/0xf48250bb09c1188884c78d76930d077476f1d439",
+    "rfqSettlement": "https://testnet.arcscan.app/address/0xe3932f379502c137744284d56355de14cf7ef009",
+    "loopRouter": "https://testnet.arcscan.app/address/0x7954338369a2e91b48b372e50560c55fc4453497"
+  },
+  "compiler": {
+    "solc": "0.8.28",
+    "optimizer": true,
+    "optimizerRuns": 500,
+    "viaIR": true,
+    "evmVersion": "cancun",
+    "forge": "1.7.1"
+  },
+  "source": {
+    "gitHead": "20856e2cb7c863b98c997eba617f57649d4dc9a5",
+    "worktreeDirtyAtDeployment": true
+  },
+  "verification": {
+    "allReceiptsSucceeded": true,
+    "compiledRuntimeMatchedOnchain": true,
+    "freshCoreInvariantsPassed": true,
+    "sourcePublishedToExplorer": true
+  }
+}
